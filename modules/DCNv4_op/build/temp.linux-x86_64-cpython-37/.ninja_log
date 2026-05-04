@@ -1,0 +1,4 @@
+# ninja log v5
+1	45024	1733389666771561865	/home/iyj0121/workspace/RViDeNet/modules/DCNv4_op/build/temp.linux-x86_64-cpython-37/home/iyj0121/workspace/RViDeNet/modules/DCNv4_op/src/vision.o	154c94eba30bb3ef
+0	124700	1733389746456247137	/home/iyj0121/workspace/RViDeNet/modules/DCNv4_op/build/temp.linux-x86_64-cpython-37/home/iyj0121/workspace/RViDeNet/modules/DCNv4_op/src/cuda/dcnv4_cuda.o	12881f2c85a38757
+1	266713	1733389888411915236	/home/iyj0121/workspace/RViDeNet/modules/DCNv4_op/build/temp.linux-x86_64-cpython-37/home/iyj0121/workspace/RViDeNet/modules/DCNv4_op/src/cuda/flash_deform_attn_cuda.o	694c375f8bf9dedb
