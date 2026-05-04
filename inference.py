@@ -43,16 +43,16 @@ def pack_rggb_raw_(raw):
 parser = argparse.ArgumentParser(description='Inference')
 parser.add_argument('--model', dest='model', type=str, default='finetune', help='model type')
 parser.add_argument('--gpu_id', dest='gpu_id', type=int, default=0, help='gpu id')
-parser.add_argument('--input_dir', type=str, default=os.path.expanduser("~/ELRVD/data/input/"), help='input path')
-parser.add_argument('--output_dir', type=str, default=os.path.expanduser("~/ELRVD/data/output/"), help='output path')
-parser.add_argument('--rgb_output_dir', type=str, default=os.path.expanduser("~/ELRVD/data/rgb_output/"), help='rgb output path')
+parser.add_argument('--input_dir', type=str, default=os.path.expanduser("~/inference/data/input/"), help='input path')
+parser.add_argument('--output_dir', type=str, default=os.path.expanduser("~/inference/data/output/"), help='output path')
+parser.add_argument('--rgb_output_dir', type=str, default=os.path.expanduser("~/inference/data/rgb_output/"), help='rgb output path')
 parser.add_argument('--vis_data', type=bool, default=False, help='whether to visualize noisy and gt data')
 args = parser.parse_args()
 
 os.environ["CUDA_VISIBLE_DEVICES"] = str(args.gpu_id)
 
-isp = torch.load(os.path.expanduser("~/ELRVD/models/isp/model_epoch770.pth")).cuda()
-model = torch.load(os.path.expanduser("~/ELRVD/models/denoiser/model_epoch500.pth")).cuda()
+isp = torch.load(os.path.expanduser("~/inference/models/isp/model_epoch770.pth")).cuda()
+model = torch.load(os.path.expanduser("~/inference/models/denoiser/model_epoch500.pth")).cuda()
 
 input_files = sorted(glob.glob(os.path.join(args.input_dir, '*.raw')))
 if not os.path.isdir(args.output_dir):
